@@ -1,6 +1,6 @@
 # Syed Sulaiman Ashrafi
 
-**Cybersecurity Engineer | Detection & Response · LLM Security Systems**
+**Cybersecurity Engineer | Detection & Response · LLM Security Systems**<br>
 📍 Turin, Italy · 🎓 MSc Cybersecurity Engineering, Politecnico di Torino
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-sulaiman-ashrafi/)
@@ -22,11 +22,11 @@ Finishing my MSc thesis: a **fully local multi-agent RAG pipeline for disk foren
 | [geocontrol-api](https://github.com/syedsulaimanashrafi/geocontrol-api) | Secure backend | TypeScript API with token auth, RBAC and full test suite |
 
 ### 🛠️ Toolkit
-**AI & LLM security:** LangGraph · LangChain · LangSmith · Ollama · RAG · guardrails · LLM gateways · prompt-injection defence · LLM evaluation
-**Security operations:** Splunk · Sumo Logic · LogRhythm · Wazuh · CrowdStrike Falcon · Defender · MISP · KQL
-**Threat modelling & risk:** MITRE ATT&CK · STRIDE · ISO/IEC 27001 / 27005
-**Forensics & testing:** Autopsy · Registry forensics · Ghidra · Wireshark · Burp Suite · Nessus · Metasploit
-**Code & ML:** Python · SQL · TypeScript · PyTorch · scikit-learn
+- **AI & LLM security:** LangGraph · LangChain · LangSmith · Ollama · RAG · guardrails · LLM gateways · prompt-injection defence · LLM evaluation
+- **Security operations:** Splunk · Sumo Logic · LogRhythm · Wazuh · CrowdStrike Falcon · Defender · MISP · KQL
+- **Threat modelling & risk:** MITRE ATT&CK · STRIDE · ISO/IEC 27001 / 27005
+- **Forensics & testing:** Autopsy · Registry forensics · Ghidra · Wireshark · Burp Suite · Nessus · Metasploit
+- **Code & ML:** Python · SQL · TypeScript · PyTorch · scikit-learn
 
 ### 📜 Certifications
 ISO/IEC 27001:2022 Lead Auditor · OCI AI Foundations Associate · AWS Cloud Practitioner · AI Security Bootcamp: Guardrails, LLM Gateways & Observability
